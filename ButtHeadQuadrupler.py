@@ -1,0 +1,22 @@
+#Butthead Quadrupler Finder by Jake Watt 12/09/26
+#Inspired by Vsauce https://www.youtube.com/shorts/y-TQq6sQ4Z0
+
+def rearrange(x):
+    stringy=list(str(x))
+    butthead=stringy[-1]
+    strlen=len(stringy)
+    for i in range (0,strlen-1):
+        butthead=str(butthead)+str(stringy[i])
+    return int(butthead)
+
+x=1
+max = 1000000
+while x>0 and x<max:
+    if rearrange(x) == 4*x:
+        print("Butthead Quadrupler found! "+str(x))
+        x=x+1
+    else:
+        pass
+        x=x+1
+
+print("Max reached")
